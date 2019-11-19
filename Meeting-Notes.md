@@ -1,1 +1,1 @@
-Notes for meeting
+Notes for meetings
