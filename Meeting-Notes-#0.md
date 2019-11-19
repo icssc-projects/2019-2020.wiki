@@ -1,7 +1,7 @@
 ## First Meeting uwu
 
 **Date:** 11/21/2019  
-**Time:** 8pm-9:30pm
+**Time:** 8pm-9:30pm  
 **Location:** TBD   
 
 1. Take Attendance
@@ -13,6 +13,7 @@
 1. Discuss my plan and goals for ICSSC Project Committee 2019-2020
    1. Design process
    1. Timeline
+   1. **Please please please _be active on Slack_**
 1. Overview of ICSSC Committee Member Benefits 🤑
 1. Overview of GitHub stuff (Organization, Wiki, Projects, etc.)
    * Does anyone want to have a mini-workshop on "the proper" Git workflow?
@@ -24,5 +25,6 @@
    * Doesn't need to think of a solution yet, but if you have one in mind, please share.
    * Come in with an open-mind (there are no bad ideas).
    * Hopefully, we can come up with something great together 😊
+1. Next ~~meeting~~ bonding event before finals? (Study session?)
 1. Conclude Meeting
 
