@@ -2,7 +2,7 @@
 
 **Date:** 11/21/2019  
 **Time:** 8pm-9:30pm  
-**Location:** TBD   
+**Location:** Kay Family Foundation Innovation Lab (ICS2 110)  
 
 1. Take Attendance
 1. Snack distribution 🍩
