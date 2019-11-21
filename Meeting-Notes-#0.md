@@ -25,6 +25,10 @@
    * Doesn't need to think of a solution yet, but if you have one in mind, please share.
    * Come in with an open-mind (there are no bad ideas).
    * Hopefully, we can come up with something great together 😊
+1. Brendan's "mini" project idea -- to do over winter break, if interested!
+   * Internal tool for ICSSC event planning
+   * Scrape data for the UCI SoC and display the class time data using a heatmap
+   * User Goal: To the determine the best time (when majority of people, doesn't have class) to plan events
 1. Next ~~meeting~~ bonding event before finals? (Study session?)
 1. Conclude Meeting
 
