@@ -16,7 +16,7 @@
    1. **Please please please _be active on Slack_**
 1. Overview of ICSSC Committee Member Benefits 🤑
 1. Overview of GitHub stuff (Organization, Wiki, Projects, etc.)
-   * Does anyone want to have a mini-workshop on "the proper" Git workflow?
+   * Does anyone want to have a mini-workshop on "the proper" Git workflow? Yes
 1. Discuss project ideas ✨
    * I don't have a project for the committee (but I do have ideas) -- I want us to "define a problem" together, rather than assigning you guys a project to do.
    * I want everyone to work on something that is meaningful to them 💖
