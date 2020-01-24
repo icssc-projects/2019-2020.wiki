@@ -17,11 +17,9 @@
    1. Do we want to host more workshops? If yes, what workshop should we host next https://localhost.mlh.io/
 1. Showcase the UCI Catalogue Search prototype.
 1. Overview of main project/goals/upcoming tasks:
-   1. **#TEAMTREES** - _work on building the prerequisite tree feature_: 
-     1. Aaron, Ritika, Yizhen
-   1. **LOL xd** - _design a mockup of the app_:
-     1. Rona, Ryan
-   1. **SQUIRRELS** - _implement/design a SQL database to store course/professor reviews_: 
-     1. Mayank, Monica, Aaron
-   1. **OLD MAN YELLS AT CLOUD** - _research/host our prototype on the cloud_: 
-     1. William, Braedon
+   1. **#TEAMTREES** - _work on building the prerequisite tree feature_: Aaron, Ritika, Yizhen
+   1. **LOL xd** - _design a mockup of the app_: Rona, Ryan
+   1. **SQUIRRELS** - _implement/design a SQL database to store course/professor reviews_: Mayank, Monica, Raman
+   1. **OLD MAN YELLS AT CLOUD** - _research/host our prototype on the cloud_: William, Braedon
+1. Briefly go over project task board.
+1. Discuss Next Meeting
