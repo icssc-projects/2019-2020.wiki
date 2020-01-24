@@ -2,7 +2,7 @@
 
 **Date:** 11/25/2019  
 **Time:** 1pm-3pm  
-**Location:** Kay Family Foundation Innovation Lab (ICS2 110)  
+**Location:** Science 168
 
 1. Take Attendance
 1. Week #1 Recap
