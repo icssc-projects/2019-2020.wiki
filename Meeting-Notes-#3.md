@@ -5,6 +5,7 @@
 **Location:** Discord
 
 1. Take Attendance
+1. Snack distribution https://www.youtube.com/watch?v=AJPMPXO4XFo
 1. Welcome Trisha Le, Evelyn Cheng, and Ryan Mohta to the committee! 🎉
    1. Introduction
    1. Brief Overview of Logistics: 
@@ -17,7 +18,7 @@
      * How to stay active on Slack?
 1. Changes next quarter
    1. Phase 2 https://github.com/icssc-projects/PeterPortal/projects/3
-   1. **Due to the current situation:** Instead of having bi-weekly in-person meeting, I want to have weekly meetings and updates on Discord.
+   1. **Due to the current situation:** Instead of having bi-weekly in-person meeting, I want to have weekly meetings on Discord.
    1. **Your responsibilities:** Remain heavily active on Slack and must put in minimum of 3-5 hours weekly on your tasks.
    1. I'm going to reform the teams (due to strength and weaknesses I observed this quarter), but that's TBD
 1. Code review/project update: Rona and Ryan did something cool 😊
