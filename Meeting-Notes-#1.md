@@ -1,6 +1,6 @@
 ## Let's get stuff done òwó
 
-**Date:** 11/25/2019  
+**Date:** 01/25/2020  
 **Time:** 1pm-3pm  
 **Location:** Science 168
 
