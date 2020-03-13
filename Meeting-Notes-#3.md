@@ -14,6 +14,7 @@
    1. Upcoming Task: https://github.com/icssc-projects/PeterPortal/issues/37
 1. Reflecting on your reflections
    1. Most people mentions that we need to improve internal communications.
+     * How to stay active on Slack?
 1. Changes next quarter
    1. Phase 2 https://github.com/icssc-projects/PeterPortal/projects/3
    1. **Due to the current situation:** Instead of having bi-weekly in-person meeting, I want to have weekly meetings and updates on Discord.
