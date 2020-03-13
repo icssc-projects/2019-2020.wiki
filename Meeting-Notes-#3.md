@@ -12,7 +12,7 @@
      * Utilize task board for progress tracking.
      * Comment on the "issue" (task) for major task update or complication.
      * Use Slack for small questions, discussion, etc.
-   1. Upcoming Task: https://github.com/icssc-projects/PeterPortal/issues/37
+   1. Upcoming Task: Establish our brand https://github.com/icssc-projects/PeterPortal/issues/37
 1. Reflecting on your reflections
    1. Most people mentions that we need to improve internal communications.
      * How to stay active on Slack?
